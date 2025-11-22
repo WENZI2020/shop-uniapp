@@ -1,0 +1,68 @@
+@charset "UTF-8";
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+#cart {
+  position: relative;
+  padding-bottom: 50px;
+}
+#cart .address {
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 999;
+}
+#cart .settle {
+  position: fixed;
+  left: auto;
+  bottom: 50px;
+  z-index: 999;
+  width: 100%;
+  max-width: 540px;
+}
+#cart .shop {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+          align-items: center;
+  font-size: 26rpx;
+  height: 80rpx;
+  padding: 0 5px;
+  border-bottom: 2rpx solid #efefef;
+}
+#cart .shop .text {
+  padding: 0 10px;
+}
+#cart .empty {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -webkit-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+          align-items: center;
+}
+#cart .empty .uni-icons {
+  padding: 30rpx 0;
+}
+#cart .empty .text {
+  color: #333333;
+  font-size: 24rpx;
+}
+

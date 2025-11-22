@@ -1,0 +1,1 @@
+<view class="my-search" style="{{('background:'+bgcolor)}}"><view data-event-opts="{{[['tap',[['$emit',['click']]]]]}}" bindtap="__e"><uni-icons vue-id="8ad891bc-1" size="17" type="search" bind:__l="__l"></uni-icons><text>搜索</text></view></view>

@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "积点商城",
+  "navigationBarTextStyle": "black",
+  "navigationBarBackgroundColor": "#f7f7f7",
+  "usingComponents": {
+    "my-search": "/components/my-search/my-search",
+    "my-addtips": "/components/my-addtips/my-addtips"
+  }
+}

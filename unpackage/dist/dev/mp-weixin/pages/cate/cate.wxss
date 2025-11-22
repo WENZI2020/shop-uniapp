@@ -1,0 +1,81 @@
+@charset "UTF-8";
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+#cate {
+  position: relative;
+}
+#cate .cates {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+}
+#cate scroll-view:first-child {
+  width: 240rpx;
+}
+#cate scroll-view:first-child .view {
+  font-size: 24rpx;
+  text-align: center;
+  line-height: 120rpx;
+  background: #f7f7f7;
+}
+#cate scroll-view:first-child .view.active {
+  position: relative;
+  background: #ffffff;
+}
+#cate scroll-view:first-child .view.active::before {
+  content: "";
+  display: block;
+  position: absolute;
+  width: 6rpx;
+  height: 60rpx;
+  background: #c00000;
+  left: 0;
+  top: 50%;
+  -webkit-transform: translateY(-50%);
+          transform: translateY(-50%);
+}
+#cate .title {
+  font-size: 24rpx;
+  font-weight: 600;
+  letter-spacing: 10rpx;
+  text-align: center;
+  line-height: 120rpx;
+}
+#cate .content {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-flex-wrap: wrap;
+          flex-wrap: wrap;
+}
+#cate .content view {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -webkit-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+          align-items: center;
+  width: 33.333%;
+  margin-bottom: 10px;
+  font-size: 24rpx;
+}
+#cate .content view image {
+  width: 120rpx;
+  height: 120rpx;
+}
+

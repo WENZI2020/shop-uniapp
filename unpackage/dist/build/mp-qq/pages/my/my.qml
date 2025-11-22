@@ -1,0 +1,1 @@
+<view id="my"><block qq:if="{{!token}}"><my-login vue-id="0be16910-1" bind:__l="__l"></my-login></block><block qq:else><my-user vue-id="0be16910-2" bind:__l="__l"></my-user></block></view>

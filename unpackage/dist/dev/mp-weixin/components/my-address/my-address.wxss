@@ -1,0 +1,77 @@
+@charset "UTF-8";
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.my-address {
+  position: relative;
+  background: #ffffff;
+  height: 190rpx;
+}
+.my-address image {
+  vertical-align: top;
+  width: 100%;
+  height: 10rpx;
+}
+.my-address .choose {
+  text-align: center;
+  padding-top: calc(90rpx - 15px);
+  height: calc(90rpx + 15px);
+}
+.my-address .address {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -webkit-flex-direction: column;
+          flex-direction: column;
+  font-size: 24rpx;
+  height: 180rpx;
+  padding: 0 5px;
+}
+.my-address .address .addr-item-1 {
+  -webkit-box-flex: 1;
+  -webkit-flex: 1;
+          flex: 1;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+  -webkit-justify-content: space-between;
+          justify-content: space-between;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.my-address .address .addr-item-1 .uni-icons {
+  padding-left: 5px;
+}
+.my-address .address .addr-item-2 {
+  -webkit-box-flex: 1;
+  -webkit-flex: 1;
+          flex: 1;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+          align-items: center;
+  overflow: hidden;
+  word-break: break-word;
+}
+.my-address .address .addr-item-2 text:first-child {
+  white-space: nowrap;
+}
+
